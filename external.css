@@ -1,0 +1,15 @@
+.external-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: green;
+    color: white;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.external-btn:hover {
+    background-color: darkgreen;
+}
